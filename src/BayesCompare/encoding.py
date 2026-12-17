@@ -33,9 +33,9 @@ def evidence(
         with respect to the different measurement channels
 
     y: NDArray, shape (n_stim,) or (n_voxels, n_stim)
-        Activation profile of a single measurement channel for each experimental
-        condition. In the case of fMRI, it represents the activations of a
-        single voxel across the space of experimental conditions or stimuli
+        Mean activation per stimuli of a single channel or a group of channels.
+        In the case of fMRI, it represents the activations of a single voxel or
+        group of voxels.
 
     mu: float, NDArray or None, default None
         Mean activation from the corresponding measurement channel. It must match
