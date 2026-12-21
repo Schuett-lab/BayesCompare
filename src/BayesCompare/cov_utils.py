@@ -49,7 +49,7 @@ def cov_sigma(
         Modified covariance matrix that represents the variance of the
         predictive distribution of y
     """
-    if not signal_var:
+    if signal_var is None:
         signal_var = 1 - noise_var
 
     module = check_input_format(cov)
